@@ -1,0 +1,418 @@
+[
+ {
+  "file": "g1_01.png",
+  "group": "g1",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, eye-level view from car windshield, realistic, daytime",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729100,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g1_00.png",
+  "round": 1
+ },
+ {
+  "file": "g1_02.png",
+  "group": "g1",
+  "prompt": "dashcam photo, Vietnamese residential street, child stepping out from behind a parked bus, eye-level view from car windshield, realistic, daytime",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729101,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g1_01.png",
+  "round": 1
+ },
+ {
+  "file": "g1_03.png",
+  "group": "g1",
+  "prompt": "dashcam photo through windshield, a large white bus parked at the curb of a Vietnamese residential street, a small child walking out from in front of the bus into the road, eye-level view, realistic photo, daytime",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729108,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g1_08.png",
+  "round": 2
+ },
+ {
+  "file": "g1_04.png",
+  "group": "g1",
+  "prompt": "dashcam photo through windshield, a large white bus parked at the curb of a Vietnamese residential street, a small child walking out from in front of the bus into the road, eye-level view, realistic photo, daytime",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729109,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g1_09.png",
+  "round": 2
+ },
+ {
+  "file": "g1_05.png",
+  "group": "g1",
+  "prompt": "dashcam photo through windshield, a large white bus parked at the curb of a Vietnamese residential street, a small child walking out from in front of the bus into the road, eye-level view, realistic photo, daytime",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729112,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g1_12.png",
+  "round": 2
+ },
+ {
+  "file": "g1_06.png",
+  "group": "g1",
+  "prompt": "dashcam photo through windshield, a large white bus parked at the curb of a Vietnamese residential street, a small child walking out from in front of the bus into the road, eye-level view, realistic photo, daytime",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729113,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g1_13.png",
+  "round": 2
+ },
+ {
+  "file": "g2_01.png",
+  "group": "g2",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing the road in front of the car, wet road reflections, street lights, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729206,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g2_06.png",
+  "round": 1
+ },
+ {
+  "file": "g2_02.png",
+  "group": "g2",
+  "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian crossing the road in front of the car, wet road reflections, street lights, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729207,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g2_07.png",
+  "round": 1
+ },
+ {
+  "file": "g2_03.png",
+  "group": "g2",
+  "prompt": "dashcam photo through windshield, Hanoi street at night in heavy rain, a pedestrian with an umbrella crossing the street in front of the car, cars ahead, wet asphalt reflections, street lights, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729208,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g2_08.png",
+  "round": 2
+ },
+ {
+  "file": "g2_04.png",
+  "group": "g2",
+  "prompt": "dashcam photo through windshield, Hanoi street at night in heavy rain, a pedestrian with an umbrella crossing the street in front of the car, cars ahead, wet asphalt reflections, street lights, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729210,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g2_10.png",
+  "round": 2
+ },
+ {
+  "file": "g2_05.png",
+  "group": "g2",
+  "prompt": "dashcam photo through windshield, Hanoi street at night in heavy rain, a pedestrian with an umbrella crossing the street in front of the car, cars ahead, wet asphalt reflections, street lights, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729211,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g2_11.png",
+  "round": 2
+ },
+ {
+  "file": "g2_06.png",
+  "group": "g2",
+  "prompt": "dashcam photo through windshield, Hanoi street at night in heavy rain, a pedestrian with an umbrella crossing the street in front of the car, cars ahead, wet asphalt reflections, street lights, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729212,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g2_12.png",
+  "round": 2
+ },
+ {
+  "file": "g3_01.png",
+  "group": "g3",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729300,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g3_00.png",
+  "round": 1
+ },
+ {
+  "file": "g3_02.png",
+  "group": "g3",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729301,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g3_01.png",
+  "round": 1
+ },
+ {
+  "file": "g3_03.png",
+  "group": "g3",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729304,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g3_04.png",
+  "round": 1
+ },
+ {
+  "file": "g3_04.png",
+  "group": "g3",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729306,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g3_06.png",
+  "round": 1
+ },
+ {
+  "file": "g3_05.png",
+  "group": "g3",
+  "prompt": "dashcam photo, narrow Vietnamese alley, parked cars, people walking, daytime, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729307,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g3_07.png",
+  "round": 1
+ },
+ {
+  "file": "g4_01.png",
+  "group": "g4",
+  "prompt": "dashcam photo, Vietnamese road in dense fog, bus and cars ahead, person on roadside, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729405,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g4_05.png",
+  "round": 1
+ },
+ {
+  "file": "g4_02.png",
+  "group": "g4",
+  "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and several cars ahead on the road with headlights on, a person walking on the roadside, eye-level view, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729408,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g4_08.png",
+  "round": 2
+ },
+ {
+  "file": "g4_03.png",
+  "group": "g4",
+  "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and several cars ahead on the road with headlights on, a person walking on the roadside, eye-level view, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729411,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g4_11.png",
+  "round": 2
+ },
+ {
+  "file": "g4_04.png",
+  "group": "g4",
+  "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and several cars ahead on the road with headlights on, a person walking on the roadside, eye-level view, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729412,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g4_12.png",
+  "round": 2
+ },
+ {
+  "file": "g4_05.png",
+  "group": "g4",
+  "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and several cars ahead on the road with headlights on, a person walking on the roadside, eye-level view, realistic photo",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729413,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g4_13.png",
+  "round": 2
+ },
+ {
+  "file": "g5_01.png",
+  "group": "g5",
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729500,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g5_00.png",
+  "round": 1
+ },
+ {
+  "file": "g5_02.png",
+  "group": "g5",
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729501,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g5_01.png",
+  "round": 1
+ },
+ {
+  "file": "g5_03.png",
+  "group": "g5",
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729504,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g5_04.png",
+  "round": 1
+ },
+ {
+  "file": "g5_04.png",
+  "group": "g5",
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses, cars, pedestrians, eye-level view, realistic",
+  "negative": "cartoon, illustration, painting, drawing, 3d render, deformed, distorted limbs, extra limbs, warped wheels, melted car, blurry, low quality, watermark, text, aerial view, top-down view",
+  "seed": 1729506,
+  "steps": 30,
+  "guidance": 7.5,
+  "size": [
+   768,
+   432
+  ],
+  "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_file": "g5_06.png",
+  "round": 1
+ }
+]
